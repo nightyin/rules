@@ -3,14 +3,14 @@
 # GENERATED-BY: scripts/update_direct.py
 # UPSTREAM: SukkaLab/ruleset.skk.moe + Loyalsoldier/surge-rules
 # EXCLUSIONS: direct-exclusions.conf
-# SOURCE-SHA256: 713682b7b50dce82ce414bd6ec4feae0cc233d6a2a1eb832267480a52f66e8e8
-# UPSTREAM-DOMAIN-RULES: 110630
+# SOURCE-SHA256: b64f977c1ecfbba9297f87934f2c8aed03c2bb6d385d741656b2afe745270d00
+# UPSTREAM-DOMAIN-RULES: 110636
 # EXCLUDED-DOMAIN-RULES: 523
 # REDUNDANT-DOMAIN-RULES: 283
-# RETAINED-DOMAIN-RULES: 109824
-# UPSTREAM-IP-RULES: 3882
+# RETAINED-DOMAIN-RULES: 109830
+# UPSTREAM-IP-RULES: 3880
 # EXCLUSION-IP-RULES: 276
-# RETAINED-IPV4-RULES: 3934
+# RETAINED-IPV4-RULES: 3932
 # RETAINED-IPV6-RULES: 0
 # ORDERING: Surge first-match; policy-owned rules MUST precede this fallback
 # POLICY: remove only fully covered domains; partial overlaps are intentional
@@ -1575,8 +1575,6 @@ DOMAIN-SUFFIX,123haiwai.com
 DOMAIN-SUFFIX,123hala.com
 DOMAIN-SUFFIX,123hao.com
 DOMAIN-SUFFIX,123huaiyun.com
-DOMAIN-SUFFIX,123juzi.com
-DOMAIN-SUFFIX,123juzi.net
 DOMAIN-SUFFIX,123kanfang.com
 DOMAIN-SUFFIX,123langlang.com
 DOMAIN-SUFFIX,123lm.com
@@ -8630,6 +8628,7 @@ DOMAIN-SUFFIX,95shubao.info
 DOMAIN-SUFFIX,95xiu.com
 DOMAIN-SUFFIX,95ye.com
 DOMAIN-SUFFIX,95yijing.com
+DOMAIN-SUFFIX,95ykf.com
 DOMAIN-SUFFIX,960123.com
 DOMAIN-SUFFIX,960638.com
 DOMAIN-SUFFIX,96090090.com
@@ -19874,6 +19873,7 @@ DOMAIN-SUFFIX,chatnos.com
 DOMAIN-SUFFIX,chatopera.com
 DOMAIN-SUFFIX,chatppt.com
 DOMAIN-SUFFIX,chatqp.net
+DOMAIN-SUFFIX,chatterflycdn.com
 DOMAIN-SUFFIX,chatvgx.com
 DOMAIN-SUFFIX,chatyygpt.com
 DOMAIN-SUFFIX,chawo.com
@@ -20901,6 +20901,7 @@ DOMAIN-SUFFIX,chinahorse.org
 DOMAIN-SUFFIX,chinahosesupply.com
 DOMAIN-SUFFIX,chinahotelgz.com
 DOMAIN-SUFFIX,chinahpa.org
+DOMAIN-SUFFIX,chinahpsy.com
 DOMAIN-SUFFIX,chinahqjjw.com
 DOMAIN-SUFFIX,chinahr.com
 DOMAIN-SUFFIX,chinahrt.com
@@ -63644,6 +63645,7 @@ DOMAIN-SUFFIX,meiyue.com
 DOMAIN-SUFFIX,meiyujt.net
 DOMAIN-SUFFIX,meiyuko.com
 DOMAIN-SUFFIX,meiyuwang.com
+DOMAIN-SUFFIX,meizgd.com
 DOMAIN-SUFFIX,meizhan.com
 DOMAIN-SUFFIX,meizhandian.com
 DOMAIN-SUFFIX,meizhanggui.cc
@@ -73074,7 +73076,9 @@ DOMAIN-SUFFIX,qifeizn.com
 DOMAIN-SUFFIX,qifeng-safety.com
 DOMAIN-SUFFIX,qifeng.com
 DOMAIN-SUFFIX,qifenxiao.com
+DOMAIN-SUFFIX,qifu.com
 DOMAIN-SUFFIX,qifu.me
+DOMAIN-SUFFIX,qifu.tech
 DOMAIN-SUFFIX,qifuip.com
 DOMAIN-SUFFIX,qigonggate.com
 DOMAIN-SUFFIX,qigongworld.net
@@ -83215,6 +83219,7 @@ DOMAIN-SUFFIX,stylechina.com
 DOMAIN-SUFFIX,styles-sys.com
 DOMAIN-SUFFIX,stzc.com
 DOMAIN-SUFFIX,stztz.com
+DOMAIN-SUFFIX,stzy.com
 DOMAIN-SUFFIX,stzzx.com
 DOMAIN-SUFFIX,su-jiao.com
 DOMAIN-SUFFIX,su-long.com
@@ -91046,6 +91051,7 @@ DOMAIN-SUFFIX,victorybio.com
 DOMAIN-SUFFIX,viczz.com
 DOMAIN-SUFFIX,vid12060hl.com
 DOMAIN-SUFFIX,viday.org
+DOMAIN-SUFFIX,vidda.tv
 DOMAIN-SUFFIX,videaba.com
 DOMAIN-SUFFIX,videasoft.com
 DOMAIN-SUFFIX,video-study.com
@@ -111032,7 +111038,6 @@ IP-CIDR,103.208.12.0/22,no-resolve
 IP-CIDR,103.208.48.0/22,no-resolve
 IP-CIDR,103.209.112.0/22,no-resolve
 IP-CIDR,103.209.136.0/22,no-resolve
-IP-CIDR,103.210.160.0/22,no-resolve
 IP-CIDR,103.210.170.0/23,no-resolve
 IP-CIDR,103.211.44.0/22,no-resolve
 IP-CIDR,103.211.220.0/22,no-resolve
@@ -111283,6 +111288,7 @@ IP-CIDR,106.230.0.0/16,no-resolve
 IP-CIDR,107.148.6.0/24,no-resolve
 IP-CIDR,107.151.212.0/24,no-resolve
 IP-CIDR,107.190.229.0/24,no-resolve
+IP-CIDR,108.165.28.0/22,no-resolve
 IP-CIDR,109.244.0.0/16,no-resolve
 IP-CIDR,110.6.0.0/15,no-resolve
 IP-CIDR,110.16.0.0/14,no-resolve
@@ -112214,6 +112220,7 @@ IP-CIDR,122.248.56.0/22,no-resolve
 IP-CIDR,123.4.0.0/14,no-resolve
 IP-CIDR,123.8.0.0/13,no-resolve
 IP-CIDR,123.49.192.0/23,no-resolve
+IP-CIDR,123.49.195.0/24,no-resolve
 IP-CIDR,123.49.231.0/24,no-resolve
 IP-CIDR,123.49.240.0/24,no-resolve
 IP-CIDR,123.49.242.0/23,no-resolve
@@ -112374,8 +112381,6 @@ IP-CIDR,132.232.0.0/16,no-resolve
 IP-CIDR,132.237.134.0/24,no-resolve
 IP-CIDR,133.226.32.0/20,no-resolve
 IP-CIDR,134.175.0.0/16,no-resolve
-IP-CIDR,136.143.186.0/23,no-resolve
-IP-CIDR,136.143.188.0/22,no-resolve
 IP-CIDR,138.252.72.0/23,no-resolve
 IP-CIDR,139.5.60.0/22,no-resolve
 IP-CIDR,139.9.0.0/18,no-resolve
@@ -113167,7 +113172,6 @@ IP-CIDR,203.223.17.0/24,no-resolve
 IP-CIDR,203.223.19.0/24,no-resolve
 IP-CIDR,203.223.20.0/24,no-resolve
 IP-CIDR,204.77.130.0/24,no-resolve
-IP-CIDR,204.141.42.0/23,no-resolve
 IP-CIDR,205.198.19.0/24,no-resolve
 IP-CIDR,207.57.167.0/24,no-resolve
 IP-CIDR,207.57.168.0/24,no-resolve
