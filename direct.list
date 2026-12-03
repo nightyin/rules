@@ -3,14 +3,14 @@
 # GENERATED-BY: scripts/update_direct.py
 # UPSTREAM: SukkaLab/ruleset.skk.moe + Loyalsoldier/surge-rules
 # EXCLUSIONS: direct-exclusions.conf
-# SOURCE-SHA256: b64f977c1ecfbba9297f87934f2c8aed03c2bb6d385d741656b2afe745270d00
-# UPSTREAM-DOMAIN-RULES: 110636
+# SOURCE-SHA256: 914421c7c9321b7a584692036cd1b407e4406714700d6cbb13a496f138bad956
+# UPSTREAM-DOMAIN-RULES: 110643
 # EXCLUDED-DOMAIN-RULES: 523
-# REDUNDANT-DOMAIN-RULES: 283
-# RETAINED-DOMAIN-RULES: 109830
-# UPSTREAM-IP-RULES: 3880
+# REDUNDANT-DOMAIN-RULES: 285
+# RETAINED-DOMAIN-RULES: 109835
+# UPSTREAM-IP-RULES: 3881
 # EXCLUSION-IP-RULES: 276
-# RETAINED-IPV4-RULES: 3932
+# RETAINED-IPV4-RULES: 3933
 # RETAINED-IPV6-RULES: 0
 # ORDERING: Surge first-match; policy-owned rules MUST precede this fallback
 # POLICY: remove only fully covered domains; partial overlaps are intentional
@@ -36228,6 +36228,7 @@ DOMAIN-SUFFIX,gdokpackaging.com
 DOMAIN-SUFFIX,gdolai.com
 DOMAIN-SUFFIX,gdou.com
 DOMAIN-SUFFIX,gdpace.com
+DOMAIN-SUFFIX,gdpass.com
 DOMAIN-SUFFIX,gdpcdz.com
 DOMAIN-SUFFIX,gdpdd.com
 DOMAIN-SUFFIX,gdpengquan.com
@@ -41211,6 +41212,7 @@ DOMAIN-SUFFIX,gzmould.com
 DOMAIN-SUFFIX,gzmpc.com
 DOMAIN-SUFFIX,gzmri.com
 DOMAIN-SUFFIX,gzmstech.com
+DOMAIN-SUFFIX,gzmtr.cc
 DOMAIN-SUFFIX,gzmtr.com
 DOMAIN-SUFFIX,gzmtrticket.com
 DOMAIN-SUFFIX,gzmylike.com
@@ -78924,6 +78926,7 @@ DOMAIN-SUFFIX,shangpuzhan.com
 DOMAIN-SUFFIX,shangquanquan.com
 DOMAIN-SUFFIX,shangque.com
 DOMAIN-SUFFIX,shangrao-marathon.com
+DOMAIN-SUFFIX,shangri-la.com
 DOMAIN-SUFFIX,shangshaban.com
 DOMAIN-SUFFIX,shangshancm.com
 DOMAIN-SUFFIX,shangshang.com
@@ -79471,6 +79474,7 @@ DOMAIN-SUFFIX,shenzheninvestment.com
 DOMAIN-SUFFIX,shenzhenjgw.com
 DOMAIN-SUFFIX,shenzhenlianhua.com
 DOMAIN-SUFFIX,shenzhenmakerfaire.com
+DOMAIN-SUFFIX,shenzhenmc.com
 DOMAIN-SUFFIX,shenzhenshouxin.com
 DOMAIN-SUFFIX,shenzhenshuixie.com
 DOMAIN-SUFFIX,shenzhentong.com
@@ -103341,6 +103345,7 @@ DOMAIN-SUFFIX,yoyojlb.com
 DOMAIN-SUFFIX,yoyokko.com
 DOMAIN-SUFFIX,yoyoogo.com
 DOMAIN-SUFFIX,yoyosc.com
+DOMAIN-SUFFIX,yoyoticket.com
 DOMAIN-SUFFIX,yoyotown.com
 DOMAIN-SUFFIX,yoyou.com
 DOMAIN-SUFFIX,yoytang.com
@@ -112581,6 +112586,7 @@ IP-CIDR,163.204.0.0/16,no-resolve
 IP-CIDR,163.227.40.0/23,no-resolve
 IP-CIDR,163.228.0.0/16,no-resolve
 IP-CIDR,163.244.246.0/24,no-resolve
+IP-CIDR,165.99.4.0/24,no-resolve
 IP-CIDR,165.101.70.0/24,no-resolve
 IP-CIDR,166.111.0.0/16,no-resolve
 IP-CIDR,167.139.0.0/16,no-resolve
