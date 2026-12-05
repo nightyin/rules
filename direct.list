@@ -3,14 +3,14 @@
 # GENERATED-BY: scripts/update_direct.py
 # UPSTREAM: SukkaLab/ruleset.skk.moe + Loyalsoldier/surge-rules
 # EXCLUSIONS: direct-exclusions.conf
-# SOURCE-SHA256: 2f75955920b59956eb1417d699b36eb5125c5e27d05a5d778af0087bb22c5e35
+# SOURCE-SHA256: 050f2fea9786ea6b2ddfbc5382d175172f43034bcaf2d31428280d74b52be623
 # UPSTREAM-DOMAIN-RULES: 110548
 # EXCLUDED-DOMAIN-RULES: 523
 # REDUNDANT-DOMAIN-RULES: 285
 # RETAINED-DOMAIN-RULES: 109740
-# UPSTREAM-IP-RULES: 3881
+# UPSTREAM-IP-RULES: 3880
 # EXCLUSION-IP-RULES: 276
-# RETAINED-IPV4-RULES: 3933
+# RETAINED-IPV4-RULES: 3932
 # RETAINED-IPV6-RULES: 0
 # ORDERING: Surge first-match; policy-owned rules MUST precede this fallback
 # POLICY: remove only fully covered domains; partial overlaps are intentional
@@ -112491,7 +112491,6 @@ IP-CIDR,163.204.0.0/16,no-resolve
 IP-CIDR,163.227.40.0/23,no-resolve
 IP-CIDR,163.228.0.0/16,no-resolve
 IP-CIDR,163.244.246.0/24,no-resolve
-IP-CIDR,165.99.4.0/24,no-resolve
 IP-CIDR,165.101.70.0/24,no-resolve
 IP-CIDR,166.111.0.0/16,no-resolve
 IP-CIDR,167.139.0.0/16,no-resolve
