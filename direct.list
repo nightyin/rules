@@ -3,7 +3,7 @@
 # GENERATED-BY: scripts/update_direct.py
 # UPSTREAM: SukkaLab/ruleset.skk.moe + Loyalsoldier/surge-rules
 # EXCLUSIONS: direct-exclusions.conf
-# SOURCE-SHA256: f2b033621f63814c63d2dd2751e4c28774ea3c4d0a99ee5469ae084556ef594c
+# SOURCE-SHA256: 0f4536e86dc5dbd49b7161d94de135bd709bb69bf7ac52cc49092befaaccb23f
 # UPSTREAM-DOMAIN-RULES: 108536
 # EXCLUDED-DOMAIN-RULES: 103
 # REDUNDANT-DOMAIN-RULES: 209
