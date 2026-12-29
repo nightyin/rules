@@ -3,14 +3,14 @@
 # GENERATED-BY: scripts/update_direct.py
 # UPSTREAM: SukkaLab/ruleset.skk.moe + Loyalsoldier/surge-rules
 # EXCLUSIONS: direct-exclusions.conf
-# SOURCE-SHA256: 7dcfc94df9bb68f22bf9bc592d641375d3c4c02ac58f92c69f91e88ea7875b04
+# SOURCE-SHA256: cf98814f6f78444e6d516be8aca9bde0edb5c273a5e32c6edd55d5efe9030a74
 # UPSTREAM-DOMAIN-RULES: 108507
 # EXCLUDED-DOMAIN-RULES: 128
 # REDUNDANT-DOMAIN-RULES: 217
 # RETAINED-DOMAIN-RULES: 108162
-# UPSTREAM-IP-RULES: 3866
+# UPSTREAM-IP-RULES: 3863
 # EXCLUSION-IP-RULES: 277
-# RETAINED-IPV4-RULES: 3918
+# RETAINED-IPV4-RULES: 3915
 # RETAINED-IPV6-RULES: 0
 # ORDERING: Surge first-match; policy-owned rules MUST precede this fallback
 # POLICY: remove only fully covered domains; partial overlaps are intentional
@@ -111591,10 +111591,7 @@ IP-CIDR,211.90.128.0/18,no-resolve
 IP-CIDR,211.90.192.0/20,no-resolve
 IP-CIDR,211.90.216.0/21,no-resolve
 IP-CIDR,211.90.224.0/19,no-resolve
-IP-CIDR,211.91.0.0/18,no-resolve
-IP-CIDR,211.91.64.0/19,no-resolve
-IP-CIDR,211.91.96.0/20,no-resolve
-IP-CIDR,211.91.120.0/21,no-resolve
+IP-CIDR,211.91.0.0/17,no-resolve
 IP-CIDR,211.91.128.0/18,no-resolve
 IP-CIDR,211.91.216.0/21,no-resolve
 IP-CIDR,211.91.224.0/19,no-resolve
