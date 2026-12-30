@@ -3,14 +3,14 @@
 # GENERATED-BY: scripts/update_direct.py
 # UPSTREAM: SukkaLab/ruleset.skk.moe + Loyalsoldier/surge-rules
 # EXCLUSIONS: direct-exclusions.conf
-# SOURCE-SHA256: cf98814f6f78444e6d516be8aca9bde0edb5c273a5e32c6edd55d5efe9030a74
-# UPSTREAM-DOMAIN-RULES: 108507
-# EXCLUDED-DOMAIN-RULES: 128
-# REDUNDANT-DOMAIN-RULES: 217
-# RETAINED-DOMAIN-RULES: 108162
-# UPSTREAM-IP-RULES: 3863
+# SOURCE-SHA256: 94bd1b171da8f801850bf84e8dbf1ed9b908267e5d7d4b0fac61e77577bc62ba
+# UPSTREAM-DOMAIN-RULES: 108976
+# EXCLUDED-DOMAIN-RULES: 150
+# REDUNDANT-DOMAIN-RULES: 649
+# RETAINED-DOMAIN-RULES: 108177
+# UPSTREAM-IP-RULES: 3860
 # EXCLUSION-IP-RULES: 277
-# RETAINED-IPV4-RULES: 3915
+# RETAINED-IPV4-RULES: 3912
 # RETAINED-IPV6-RULES: 0
 # ORDERING: Surge first-match; policy-owned rules MUST precede this fallback
 # POLICY: remove only fully covered domains; partial overlaps are intentional
@@ -10560,6 +10560,10 @@ DOMAIN-SUFFIX,allptt.com
 DOMAIN-SUFFIX,allrace.com
 DOMAIN-SUFFIX,allred.vip
 DOMAIN-SUFFIX,allsafeip.com
+DOMAIN-SUFFIX,allsaints.group
+DOMAIN-SUFFIX,allsaints.site
+DOMAIN-SUFFIX,allsaints.tv
+DOMAIN-SUFFIX,allsaintsm.com
 DOMAIN-SUFFIX,allsaintsmusic.com
 DOMAIN-SUFFIX,allschool.com
 DOMAIN-SUFFIX,allschoolcdn.com
@@ -11793,6 +11797,9 @@ DOMAIN-SUFFIX,aso100.com
 DOMAIN-SUFFIX,aso114.com
 DOMAIN-SUFFIX,aso120.com
 DOMAIN-SUFFIX,asoasm.com
+DOMAIN-SUFFIX,asofme.com
+DOMAIN-SUFFIX,asofone.com
+DOMAIN-SUFFIX,asofone.xyz
 DOMAIN-SUFFIX,asosde.com
 DOMAIN-SUFFIX,asosoaiid.com
 DOMAIN-SUFFIX,asp168.com
@@ -12658,6 +12665,7 @@ DOMAIN-SUFFIX,baiduwebgame.com
 DOMAIN-SUFFIX,baiduxiaodai.com
 DOMAIN-SUFFIX,baiduxiaoshuo.com
 DOMAIN-SUFFIX,baiduyangguang.org
+DOMAIN-SUFFIX,baiduyijian.com
 DOMAIN-SUFFIX,baiduyun.com
 DOMAIN-SUFFIX,baiduyun.wiki
 DOMAIN-SUFFIX,baiduyuncdn.com
@@ -18022,6 +18030,7 @@ DOMAIN-SUFFIX,cddq120.com
 DOMAIN-SUFFIX,cddscj.com
 DOMAIN-SUFFIX,cddsgk.com
 DOMAIN-SUFFIX,cddwlkj.com
+DOMAIN-SUFFIX,cddyjy.com
 DOMAIN-SUFFIX,cdeaa.com
 DOMAIN-SUFFIX,cdedu.com
 DOMAIN-SUFFIX,cdeledu.com
@@ -18755,6 +18764,7 @@ DOMAIN-SUFFIX,cgreentown.com
 DOMAIN-SUFFIX,cgris.net
 DOMAIN-SUFFIX,cgrpark.com
 DOMAIN-SUFFIX,cgrzzl.com
+DOMAIN-SUFFIX,cgsan.com
 DOMAIN-SUFFIX,cgsec.com
 DOMAIN-SUFFIX,cgsfusion.com
 DOMAIN-SUFFIX,cgsoft.net
@@ -25175,6 +25185,7 @@ DOMAIN-SUFFIX,cyrx.com
 DOMAIN-SUFFIX,cys.world
 DOMAIN-SUFFIX,cysq.com
 DOMAIN-SUFFIX,cystool.com
+DOMAIN-SUFFIX,cysuo.com
 DOMAIN-SUFFIX,cyswkj.com
 DOMAIN-SUFFIX,cyswxa.com
 DOMAIN-SUFFIX,cysy-cn.com
@@ -28328,6 +28339,7 @@ DOMAIN-SUFFIX,doubaninfo.com
 DOMAIN-SUFFIX,doubanio.com
 DOMAIN-SUFFIX,doubao-dev.com
 DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,doubao.link
 DOMAIN-SUFFIX,doubaoapps.com
 DOMAIN-SUFFIX,doubaocdn.com
 DOMAIN-SUFFIX,doubaozhidao.com
@@ -55056,6 +55068,7 @@ DOMAIN-SUFFIX,kdcloud.com
 DOMAIN-SUFFIX,kdclub.net
 DOMAIN-SUFFIX,kdcnu.com
 DOMAIN-SUFFIX,kdf.ink
+DOMAIN-SUFFIX,kdgalaxy.com
 DOMAIN-SUFFIX,kdgcsoft.com
 DOMAIN-SUFFIX,kdhaf.com
 DOMAIN-SUFFIX,kdhj-edu.net
@@ -59804,6 +59817,7 @@ DOMAIN-SUFFIX,loushi.com
 DOMAIN-SUFFIX,lousj.com
 DOMAIN-SUFFIX,lousw.com
 DOMAIN-SUFFIX,louyue.com
+DOMAIN-SUFFIX,lovart.ai
 DOMAIN-SUFFIX,lovcuty.com
 DOMAIN-SUFFIX,love-freedom.com
 DOMAIN-SUFFIX,love-math-edu.com
@@ -71549,6 +71563,7 @@ DOMAIN-SUFFIX,qianwa.com
 DOMAIN-SUFFIX,qianwanku.com
 DOMAIN-SUFFIX,qianwen.com
 DOMAIN-SUFFIX,qianwenai.com
+DOMAIN-SUFFIX,qianwenaiapi.com
 DOMAIN-SUFFIX,qianxiangbank.com
 DOMAIN-SUFFIX,qianxibj.net
 DOMAIN-SUFFIX,qianximiye.com
@@ -84920,6 +84935,7 @@ DOMAIN-SUFFIX,tencentcloudga030.net
 DOMAIN-SUFFIX,tencentcloudipv6.com
 DOMAIN-SUFFIX,tencentcloudlab.com
 DOMAIN-SUFFIX,tencentcloudlive.com
+DOMAIN-SUFFIX,tencentcloudmaas.com
 DOMAIN-SUFFIX,tencentcloudmarket.com
 DOMAIN-SUFFIX,tencentcloudmq.com
 DOMAIN-SUFFIX,tencentcloudns.com
@@ -90568,7 +90584,6 @@ DOMAIN-SUFFIX,wanfucc.com
 DOMAIN-SUFFIX,wanfudaluye.com
 DOMAIN-SUFFIX,wanfukang.cc
 DOMAIN-SUFFIX,wanfuqianqiu.com
-DOMAIN-SUFFIX,wang
 DOMAIN-SUFFIX,wang-li.com
 DOMAIN-SUFFIX,wang-nan.com
 DOMAIN-SUFFIX,wang-russell.cc
@@ -108254,7 +108269,6 @@ IP-CIDR,27.0.128.0/24,no-resolve
 IP-CIDR,27.0.130.0/23,no-resolve
 IP-CIDR,27.0.164.0/22,no-resolve
 IP-CIDR,27.0.204.0/22,no-resolve
-IP-CIDR,27.0.208.0/21,no-resolve
 IP-CIDR,27.8.0.0/13,no-resolve
 IP-CIDR,27.16.0.0/12,no-resolve
 IP-CIDR,27.36.0.0/14,no-resolve
@@ -109367,7 +109381,6 @@ IP-CIDR,103.205.192.0/22,no-resolve
 IP-CIDR,103.205.252.0/22,no-resolve
 IP-CIDR,103.207.228.0/22,no-resolve
 IP-CIDR,103.208.12.0/22,no-resolve
-IP-CIDR,103.208.48.0/22,no-resolve
 IP-CIDR,103.209.112.0/22,no-resolve
 IP-CIDR,103.209.136.0/22,no-resolve
 IP-CIDR,103.210.170.0/23,no-resolve
@@ -110916,7 +110929,6 @@ IP-CIDR,163.204.0.0/16,no-resolve
 IP-CIDR,163.227.40.0/23,no-resolve
 IP-CIDR,163.228.0.0/16,no-resolve
 IP-CIDR,163.244.246.0/24,no-resolve
-IP-CIDR,165.99.4.0/24,no-resolve
 IP-CIDR,165.101.70.0/24,no-resolve
 IP-CIDR,166.111.0.0/16,no-resolve
 IP-CIDR,167.139.0.0/16,no-resolve
